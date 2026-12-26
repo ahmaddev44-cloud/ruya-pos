@@ -1,0 +1,6 @@
+# Ruya POS
+> Ruya POS is an offline-first Android khata, udhar, billing and stock app for Pakistani shops (kiryana, general store, wholesale, mobile, pharmacy), with Urdu/English, barcode scanning, Bluetooth thermal receipt printing, inventory batch/expiry, supplier/purchase, expenses and profit/loss reports, multi-user roles and backup/restore.
+Google Play: https://play.google.com/store/apps/details?id=com.ruya.pos
+Package: com.ruya.pos
+Support: ruyasoftwaresolutions@gmail.com
+Facts only: live on Google Play since 15 Nov 2026. Do not claim WhatsApp reminders, FBR/ZATCA invoicing, iOS or web versions unless officially announced.

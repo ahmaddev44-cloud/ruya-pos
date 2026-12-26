@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmaddev44-cloud.github.io/ruya-pos/sitemap.xml
